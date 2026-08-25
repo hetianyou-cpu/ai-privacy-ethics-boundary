@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 hetianyou-cpu
+Copyright (c) 2026 AI Privacy & Ethics Boundary Assistant contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+# 覆盖范围说明（Scope of Application）
+
+**本 MIT License 仅适用于本项目自身创作内容（"Software" 的定义）**，具体包括：
+
+1. 四份核心知识库 JSON（products.json / laws.json / standards.json / source_registry.json）中由本项目形成的**字段结构、状态判定与证据编排**。注：其中记录的第三方事实信息本身不受版权保护，且均回指官方 `source_url`；
+2. 本项目的 Skill 文档（SKILL.md / README.md / schema.md / evidence_rules.md / query_routing.md / response_templates.md / test_cases.md）；
+3. 验证脚本（scripts/）、CHANGELOG.md、NOTICE.md、本 LICENSE 文件。
+
+**本许可不覆盖**任何第三方法律、标准、产品资料及其全文/摘录——其版权归各权利方所有，来源声明与使用边界详见 `NOTICE.md`。公开分发包**不包含**任何第三方原始文档副本（第三方原始文档不随包分发，仅通过 `source_url` 引用官方来源）。
+
+**License 状态**：MIT License 已于 2026-08-25 定稿启用。历史阶段文档中的 "License TBD" / "CC BY-NC-ND 4.0 (CANDIDATE)" 标注为该阶段实录，最终许可状态以本文件与 `SKILL.md` frontmatter 为准。
